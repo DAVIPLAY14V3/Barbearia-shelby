@@ -3,19 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A Barbearia Shelby — cortes, barba e cuidado masculino em Curitiba. Agendamento online fácil e rápido." />
-  <title>A Barbearia Shelby | Cortes & Barba em Curitiba</title>
+  <meta name="description" content="Shelby — barbearia em Belo Horizonte. Corte, barba e cuidado masculino com atendimento de excelência. Agende online." />
+  <title>Shelby · Barbearia em Belo Horizonte | Corte, Barba e Cuidado</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- HEADER / NAV -->
+
+  <!-- ÍCONES (sprite SVG) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="6" cy="6" r="3" /><path d="M8.12 8.12 12 12" /><path d="M20 4 8.12 15.88" /><circle cx="6" cy="18" r="3" /><path d="M14.8 14.8 20 20" />
+    </symbol>
+    <symbol id="i-razor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 9v6" /><path d="M4 9l11 4-11 4z" /><rect x="15" y="7.5" width="5" height="9" rx="2.5" />
+    </symbol>
+    <symbol id="i-droplets" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z" /><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" />
+    </symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /><path d="M20 3v4" /><path d="M22 5h-4" />
+    </symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+    </symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08" /><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z" />
+    </symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" />
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </symbol>
+    <symbol id="i-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="11" /><circle cx="8" cy="8" r="2.4" /><circle cx="8" cy="16" r="2.4" /><path d="M10 10l7 7" /><path d="M21 5l-8 9" /><path d="M15 15l5 5" />
+    </symbol>
+  </svg>
+
+  <!-- HEADER -->
   <header id="header">
     <div class="container nav-wrapper">
       <a href="#home" class="logo">
-        <span class="logo-mark">💈</span> Shelby
+        <svg class="logo-mark"><use href="#i-logo" /></svg>
+        <span>Shelby</span>
       </a>
       <nav id="nav" class="nav">
         <a href="#home" class="nav-link">Início</a>
@@ -23,7 +65,7 @@
         <a href="#equipe" class="nav-link">Equipe</a>
         <a href="#galeria" class="nav-link">Galeria</a>
         <a href="#contato" class="nav-link">Contato</a>
-        <a href="#agendamento" class="btn btn-small">Agendar</a>
+        <a href="#agendamento" class="btn btn-small btn-dark">Agendar</a>
       </nav>
       <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
         <span></span><span></span><span></span>
@@ -33,10 +75,12 @@
 
   <!-- HERO -->
   <section id="home" class="hero">
+    <div class="hero-bg" style="background-image:url('images/hero.jpg')"></div>
+    <div class="hero-overlay"></div>
     <div class="container hero-content">
-      <p class="hero-eyebrow">Curitiba · desde 2014</p>
-      <h1>Arte, estilo e <span>tradição</span> para homens que cuidam de si.</h1>
-      <p class="hero-sub">Corte clássico, barba perfeita e atendimento de alto nível. Aqui o tempo para a sua imagem vale a pena.</p>
+      <p class="hero-eyebrow">Belo Horizonte · desde 2014</p>
+      <h1>Corte, barba e cuidado<br />para homens que se cuidam.</h1>
+      <p class="hero-sub">A Shelby é uma barbearia de método e bom gosto: ambiente acolhedor, profissionais especializados e o tempo que cada homem merece para o seu cuidado.</p>
       <div class="hero-actions">
         <a href="#agendamento" class="btn btn-primary">Agendar horário</a>
         <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
@@ -53,71 +97,71 @@
   <section id="sobre" class="section">
     <div class="container sobre-grid">
       <div class="sobre-text">
-        <p class="section-eyebrow">Sobre nós</p>
-        <h2>Mais que uma barbearia, um ponto de encontro.</h2>
-        <p>A Shelby surgiu da vontade de levar o serviço de barbearia clássica de volta à cidade: ambiente com atmosfera de lounge, profissionais especializados e a atenção que você merece em cada detalhe — do corte à barba, do atendimento ao café.</p>
+        <p class="section-eyebrow">Sobre a Shelby</p>
+        <h2>Mais que uma barbearia,<br />um lugar para voltar.</h2>
+        <p>A Shelby nasceu em Belo Horizonte com uma ideia simples: fazer da barbearia o lugar onde o homem vai, fica à vontade e sai bem cuidado. Atendimento com horário marcado, técnica de barbeiro de verdade e atenção aos detalhes que fazem a diferença no resultado.</p>
         <ul class="check-list">
-          <li>Atendimento com horário marcado, sem filas</li>
-          <li>Corte e barba feitos com técnica e cuidado</li>
-          <li>Produtos profissionais de cabelo e barba</li>
-          <li>Ambiente moderno, relaxante e acolhedor</li>
+          <li>Agendamento por horário — sem filas, sem espera</li>
+          <li>Corte e barba com técnica clássica e acabamento preciso</li>
+          <li>Produtos profissionals para cabelo e barba</li>
+          <li>Ambiente limpo, moderno e sem pressa</li>
         </ul>
+        <a href="#agendamento" class="text-link">Reservar meu horário →</a>
       </div>
-      <div class="sobre-card">
-        <div class="card-glow"></div>
-        <h3>Nosso diferencial</h3>
-        <p>"Onde cada cliente sai não apenas bem aparado, mas melhor do que chegou."</p>
+      <div class="sobre-photo">
+        <img src="images/sobre.jpg" alt="Ambiente da barbearia Shelby" />
       </div>
     </div>
   </section>
 
   <!-- SERVIÇOS -->
-  <section id="servicos" class="section section-dark">
+  <section id="servicos" class="section section-soft">
     <div class="container">
       <div class="section-head">
-        <p class="section-eyebrow light">Serviços</p>
-        <h2>O que fazemos por você</h2>
+        <p class="section-eyebrow">Serviços</p>
+        <h2>O cuidado que você merece</h2>
+        <p class="section-sub">De corte a barba, cada serviço pensado para o seu bem-estar e o seu estilo.</p>
       </div>
       <div class="services-grid">
         <div class="service-card">
-          <div class="service-icon">✂️</div>
+          <div class="service-icon"><svg><use href="#i-scissors" /></svg></div>
           <h3>Corte de cabelo</h3>
-          <p>Corte sob medida, combinando técnica clássica e estilo contemporâneo para o seu perfil.</p>
+          <p>Corte sob medida, alinhado ao seu estilo e ao seu tipo de cabelo. Clássico ou moderno, o resultado é sempre limpo e alinhado.</p>
           <span class="price">R$ 45</span>
         </div>
         <div class="service-card featured">
           <span class="badge">Mais pedido</span>
-          <div class="service-icon">🪒</div>
+          <div class="service-icon"><svg><use href="#i-razor" /></svg></div>
           <h3>Corte + Barba</h3>
-          <p>O pacote completo: corte preciso e barba modelada com lâmina e aparador, finishing impecável.</p>
+          <p>O pacote completo: corte preciso e barba modelada com técnica de barbeiro, com acabamento impecável para sair pronto.</p>
           <span class="price">R$ 75</span>
         </div>
         <div class="service-card">
-          <div class="service-icon">🧴</div>
+          <div class="service-icon"><svg><use href="#i-droplets" /></svg></div>
           <h3>Aparação de barba</h3>
-          <p>Modelagem, degradê e hidratação da barba. A pele do rosto tratada com atenção aos detalhes.</p>
+          <p>Modelagem, degradê e definição da barba com os produtos certos. A barba tratada, com a pele do rosto bem cuidada.</p>
           <span class="price">R$ 35</span>
         </div>
         <div class="service-card">
-          <div class="service-icon">💆</div>
+          <div class="service-icon"><svg><use href="#i-sparkles" /></svg></div>
           <h3>Spa do rosto</h3>
-          <p>Limpeza de pele, máscara e relaxamento. O cuidado que prepara a pele para um bom barbear.</p>
+          <p>Limpeza de pele, hidratação e relaxamento. O cuidado que prepara o rosto para um barbear ainda melhor.</p>
           <span class="price">R$ 55</span>
         </div>
         <div class="service-card">
-          <div class="service-icon">🔥</div>
+          <div class="service-icon"><svg><use href="#i-flame" /></svg></div>
           <h3>Corte com queima</h3>
-          <p>Técnica com linha e degrade marcado. Para quem quer um visual moderno e definido.</p>
+          <p>Degradê marcado e linhas bem definidas. Para quem quer um visual moderno, com identidade e muito alinhado.</p>
           <span class="price">R$ 60</span>
         </div>
         <div class="service-card">
-          <div class="service-icon">🧑‍🦱</div>
+          <div class="service-icon"><svg><use href="#i-brush" /></svg></div>
           <h3>Sobrancelhas</h3>
-          <p>Modelagem cuidadosa das sobrancelhas para harmonizar o seu rosto.</p>
+          <p>Modelagem cuidadosa das sobrancelhas para harmonizar o seu rosto e deixar o olhar em destaque.</p>
           <span class="price">R$ 25</span>
         </div>
       </div>
-      <p class="note">* Valores sujeitos a alterações. Consultoria e orçamento gratuitos na visita.</p>
+      <p class="note">* Valores sujeitos a alterações. Orçamento e consultoria gratuitos na visita.</p>
     </div>
   </section>
 
@@ -130,41 +174,41 @@
       </div>
       <div class="team-grid">
         <div class="team-card">
-          <div class="team-avatar">1</div>
+          <div class="team-photo"><img src="images/team1.jpg" alt="Marcos Alves, barbeiro da Shelby" /></div>
           <h3>Marcos Alves</h3>
           <p class="role">Barbeiro · 12 anos de experiência</p>
           <p>Especialista em cortes clássicos e barbas tradicionais.</p>
         </div>
         <div class="team-card">
-          <div class="team-avatar">2</div>
+          <div class="team-photo"><img src="images/team2.jpg" alt="Rafael Mendes, barbeiro da Shelby" /></div>
           <h3>Rafael Mendes</h3>
           <p class="role">Barbeiro · 8 anos de experiência</p>
           <p>Focado em estilos modernos, degradês e identidade visual.</p>
         </div>
         <div class="team-card">
-          <div class="team-avatar">3</div>
+          <div class="team-photo"><img src="images/team3.svg" alt="Lucas Ribeiro, barbeiro da Shelby" /></div>
           <h3>Lucas Ribeiro</h3>
           <p class="role">Barbeiro · 6 anos de experiência</p>
-          <p>Cuidados com barba e skin care do rosto.</p>
+          <p>Cuidados com barba e a pele do rosto, com muito cuidado.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- GALERIA -->
-  <section id="galeria" class="section section-dark">
+  <section id="galeria" class="section section-soft">
     <div class="container">
       <div class="section-head">
-        <p class="section-eyebrow light">Galeria</p>
-        <h2>Nossos trabalhos</h2>
+        <p class="section-eyebrow">Galeria</p>
+        <h2>Nosso trabalho, em fotos</h2>
       </div>
       <div class="gallery-grid">
-        <div class="gallery-item g1"><span>Corte degradê</span></div>
-        <div class="gallery-item g2"><span>Barba tradicional</span></div>
-        <div class="gallery-item g3"><span>Corte moderno</span></div>
-        <div class="gallery-item g4"><span>Aparação fina</span></div>
-        <div class="gallery-item g5"><span>Degradê afiado</span></div>
-        <div class="gallery-item g6"><span>Style & barba</span></div>
+        <div class="gallery-item"><img src="images/g1.jpg" alt="Corte degradê na Shelby" /><span>Corte degradê</span></div>
+        <div class="gallery-item"><img src="images/g2.jpg" alt="Aparação de barba na Shelby" /><span>Aparação de barba</span></div>
+        <div class="gallery-item"><img src="images/g3.jpg" alt="Corte moderno na Shelby" /><span>Corte moderno</span></div>
+        <div class="gallery-item"><img src="images/g4.jpg" alt="Barba tradicional na Shelby" /><span>Barba tradicional</span></div>
+        <div class="gallery-item"><img src="images/g5.jpg" alt="Corte com queima na Shelby" /><span>Corte com queima</span></div>
+        <div class="gallery-item"><img src="images/g6.jpg" alt="Ambiente da Shelby" /><span>O ambiente</span></div>
       </div>
     </div>
   </section>
@@ -175,11 +219,11 @@
       <div class="agenda-info">
         <p class="section-eyebrow">Agendamento</p>
         <h2>Reserve seu horário</h2>
-        <p>Preencha o formulário e em breve entramos em contato para confirmar o seu horário. Prefere falar direto? Estamos no WhatsApp também.</p>
+        <p>Preencha o formulário e em breve entramos em contato para confirmar o seu horário. Prefere falar direto? É só chamar no WhatsApp.</p>
         <ul class="info-list">
-          <li><span>📍</span> Rua XV de Novembro, 1234 · Centro, Curitiba</li>
-          <li><span>🕐</span> Seg a Sáb · 09h às 19h (Dom fechado)</li>
-          <li><span>📞</span> (41) 9999-0000</li>
+          <li><svg><use href="#i-map-pin" /></svg><span>Avenida Santa Terezinha, 183 · Paquetá, BH, MG · 31365-000</span></li>
+          <li><svg><use href="#i-clock" /></svg><span>Seg a Sáb · 09h às 19h · Dom fechado</span></li>
+          <li><svg><use href="#i-phone" /></svg><span>(31) 9999-0000</span></li>
         </ul>
       </div>
       <form id="booking-form" class="booking-form" novalidate>
@@ -188,7 +232,7 @@
             <input type="text" name="nome" required placeholder="Seu nome" />
           </label>
           <label>Telefone
-            <input type="tel" name="telefone" required placeholder="(41) 9XXXX-XXXX" />
+            <input type="tel" name="telefone" required placeholder="(31) 9XXXX-XXXX" />
           </label>
         </div>
         <div class="form-row">
@@ -210,26 +254,31 @@
         <label>Comentário (opcional)
           <textarea name="comentario" rows="3" placeholder="Alguma preferência ou observação?"></textarea>
         </label>
-        <button type="submit" class="btn btn-primary btn-block">Solicitar agendamento</button>
+        <button type="submit" class="btn btn-dark btn-block">Solicitar agendamento</button>
         <p id="form-success" class="form-success" hidden>✅ Agendamento solicitado! Entraremos em contato em breve.</p>
       </form>
     </div>
   </section>
 
-  <!-- CONTATO / FOOTER -->
+  <!-- FOOTER -->
   <footer id="contato" class="footer">
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="#home" class="logo">
-          <span class="logo-mark">💈</span> Shelby
+          <svg class="logo-mark"><use href="#i-logo" /></svg>
+          <span>Shelby</span>
         </a>
-        <p>Barbearia de tradição e estilo. Cuidando da imagem masculina em Curitiba.</p>
+        <p>Barbearia de método e bom gosto. Cuidando da imagem masculina em Belo Horizonte, com atendimento que faz a diferença.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><svg><use href="#i-instagram" /></svg></a>
+          <a href="#" aria-label="Facebook"><svg><use href="#i-facebook" /></svg></a>
+        </div>
       </div>
       <div class="footer-col">
         <h4>Contato</h4>
-        <p>(41) 9999-0000</p>
-        <p>whatsapp: (41) 9999-0000</p>
-        <p>contato@barbeariavintage.com.br</p>
+        <p>(31) 9999-0000</p>
+        <p>WhatsApp: (31) 9999-0000</p>
+        <p>contato@barbeariashelby.com.br</p>
       </div>
       <div class="footer-col">
         <h4>Horário</h4>
@@ -238,13 +287,13 @@
       </div>
       <div class="footer-col">
         <h4>Endereço</h4>
-        <p>Rua XV de Novembro, 1234</p>
-        <p>Centro · Curitiba, PR</p>
+        <p>Avenida Santa Terezinha, 183</p>
+        <p>Paquetá · Belo Horizonte, MG</p>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="container">
-        <p>© 2026 Barbearia Shelby · Feito com ✂️ em Curitiba</p>
+        <p>© 2026 Shelby Barbearia · Feito em Belo Horizonte</p>
       </div>
     </div>
   </footer>
