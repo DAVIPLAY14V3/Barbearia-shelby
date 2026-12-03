@@ -1,4 +1,4 @@
-# ⚡ Barbearia Vintage
+# 💈 Barbearia Shelby
 
 Site institucional de uma barbearia, em HTML/CSS/JavaScript (sem dependências, sem build).
 
@@ -27,7 +27,7 @@ Abra http://localhost:8000 no navegador.
    ```bash
    git init
    git add .
-   git commit -m "Site da Barbearia Vintage"
+   git commit -m "Site da Barbearia Shelby"
    git branch -M main
    git remote add origin https://github.com/<seu-usuario>/barbearia-vintage.git
    git push -u origin main
